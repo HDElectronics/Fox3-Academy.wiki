@@ -10,14 +10,14 @@ Fox3 Academy is built by DCS pilots for DCS pilots. Every kind of help counts, a
 | A module expert | Bring evidence: manual pages, track files, Tacview captures, with the DCS version. |
 | An instructor | Suggest lessons and drills with the `lesson` label. |
 | A web developer | Pick an issue labelled `good first issue` or `help wanted`, or a task from the backlog. |
-| A 3D artist | Propose an openly licensed aircraft model (see the roadmap, "Aircraft presentation"). |
+| A 3D artist | Improve or add an aircraft or store model. Every model is built by a Blender Python generator in `scripts/assets/source` and rebuilt with `scripts/assets/rebuild_models.py` (see `docs/assets`). |
 
 ## Where the work is
 
 - **[Issues](https://github.com/HDElectronics/Fox3-Academy/issues)**: bugs, DCS accuracy reports, ideas.
 - **[Project board](https://github.com/HDElectronics/Fox3-Academy/projects)**: what is planned and in flight.
 - **[BACKLOG.md](https://github.com/HDElectronics/Fox3-Academy/blob/main/BACKLOG.md)**: prioritised open work with done-when criteria.
-- **[ROADMAP.md](https://github.com/HDElectronics/Fox3-Academy/blob/main/ROADMAP.md)**: where it is heading next (flight fundamentals, comms, WVR).
+- **[ROADMAP.md](https://github.com/HDElectronics/Fox3-Academy/blob/main/ROADMAP.md)**: where it is heading next.
 
 ## Your first pull request
 
@@ -29,7 +29,7 @@ Fox3 Academy is built by DCS pilots for DCS pilots. Every kind of help counts, a
    - Colours and fonts from the design system only.
 3. Work on a focused branch. Add a test for every logic fix.
 4. Run `npm run check` (typecheck, tests, build). CI runs the same on your pull request.
-5. For UI changes, screenshot the page at 1440 and 390 wide with `scripts/shot.sh`.
+5. For UI changes, screenshot the page at 1440 and 820 wide with `scripts/shot.sh` (the app is desktop and tablet only).
 6. Open the pull request and fill in the template.
 
 ## Labels
@@ -47,9 +47,9 @@ Fox3 Academy is built by DCS pilots for DCS pilots. Every kind of help counts, a
 | Path | What lives there |
 |---|---|
 | `src/data` | Aircraft, radars, missiles, RWRs, bindings, procedures, sources |
-| `src/sim` | World loop, flight, radar, RWR, launch rules, missile model, AI, scenarios |
-| `src/render` | three.js kit: stage, jets, tactical view, radar volume, cameras, replay |
-| `src/ui` | Controls, panels and canvas cockpit displays |
+| `src/sim` | World loop, flight, radar, jamming, IFF, datalink, RWR, launch rules, missile model, SAMs, AI, scenarios, air-to-ground (Shkval, targeting pod, Maverick, weapons) |
+| `src/render` | three.js kit: stage, jets and their models, tactical view, radar volume, cameras, replay, attack scene |
+| `src/ui` | Controls, panels and canvas cockpit displays (radars, RWRs, HUDs, MFCD pages) |
 | `src/pages` | One folder per module |
 
 More in the [developer guide](https://github.com/HDElectronics/Fox3-Academy/blob/main/docs/developer-guide.md).

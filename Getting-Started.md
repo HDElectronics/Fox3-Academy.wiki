@@ -23,24 +23,26 @@ to your DCS rig.
 ## First flight
 
 1. **Pick your jet** in the Jet menu, top right. The app repaints itself in that jet's cockpit colour:
-   turquoise for Flankers and Fulcrums, grey for Western jets.
+   turquoise for Flankers, Fulcrums and the Su-25T, grey for Western jets.
 2. **Set units** with the button next to it (km and m, or nm and ft). Russian jets start metric.
-3. **Open Learn** and follow the lesson path: Radar, TWS, Missiles, Defense, RWR. Progress is saved per jet,
-   in your browser only.
+3. **Open Learn** and follow the lesson path for your jet. Fighters: Radar, TWS, Missiles, Defense, RWR, then
+   Pattern & landing and Merge & guns. Attack jets: their own tab (Shkval & Vikhr for the Su-25T, Targeting pod &
+   Mavericks for the A-10C II), then CAS & JTAC. **Progress** shows what you have done on every jet; it is saved in
+   your browser only.
 4. **Open Practice** for the free TWS lab and the Radar, Missile and Defense experiments.
 5. **Open Fly** for a full sortie, or **Reference** for your kneeboard.
 
-## On a phone
+## Screens
 
-![TWS lesson on a 390 px phone, Su-27 skin](images/tws-phone.png)
-
-The 3D world stays the main surface. **World**, **Displays** and **Controls** tabs show one workspace at a
-time, and switching tabs keeps the simulation running.
+Fox3 Academy is made for a desktop or a tablet. On a narrow window the 3D world stays the main surface, with
+**World**, **Displays** and **Controls** tabs; switching tabs keeps the simulation running. On a tablet the flying
+pages show touch controls. Phones get a short panel asking for a bigger screen.
 
 ## Keys
 
 Wherever you operate the radar or weapons, the app uses your jet's DCS keys where DCS has a default and shows
 them as key caps on the buttons. Everything is also clickable. When a full-fidelity module has no keyboard
-default, the app offers a clearly marked stand-in key.
+default, the app offers a clearly marked stand-in key or a button. On a Mac the key caps use Mac names
+(Option, Control).
 
 Next: [Module Tour](Module-Tour).

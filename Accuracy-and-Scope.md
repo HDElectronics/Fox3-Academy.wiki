@@ -5,15 +5,19 @@ Fox3 Academy is a tactics trainer for DCS gameplay. It is not a flight simulator
 ## What it models
 
 What a DCS player sees and uses: cockpit displays, key bindings, the in-game launch-zone numbers, RWR cues,
-and which defensive moves work in the game. Radar, RWR and missiles are gameplay abstractions tuned to
-reproduce DCS outcomes.
+jam symbols and burn-through, IFF replies, the datalink picture, the JTAC's radio calls, and which defensive moves
+work in the game. Radar, RWR, missiles, SAMs and air-to-ground weapons are gameplay abstractions tuned to reproduce
+DCS outcomes.
 
 ## What it simplifies
 
-- **Flight**: you fly a tactical autopilot (heading, altitude, speed, G, afterburner), not stick and rudder.
-- **Missiles**: tuned to DCS launch-zone numbers and speed-over-time behaviour, not modelled from real weapon data.
-- **Undocumented behaviour**: a few DCS behaviours are not documented anywhere. The app labels them
-  "simplified" or "not verified" instead of guessing.
+- **Flight**: BVR pages fly a tactical autopilot (heading, altitude, speed, G, afterburner); the flying and attack
+  pages give simple hand flying, not a flight model.
+- **Weapons**: tuned to DCS launch-zone numbers and speed-over-time behaviour, not modelled from real weapon data.
+- **Sensors**: jamming is one burn-through range per radar, IFF assumes every friend answers, the AWACS sees every
+  aircraft in range. The A-10C II pod's fields of view, zoom factor and track gates are trainer values.
+- **Undocumented behaviour**: a few DCS behaviours are not documented anywhere (for example when the AI JTAC clears
+  you hot, or the AI's "ECM Using" default). The app labels them "simplified" or "not verified" instead of guessing.
 
 Each lab has an **Accuracy notes** section, other pages a "Simplified here" note. The full list lives in
 [docs/dcs-accuracy.md](https://github.com/HDElectronics/Fox3-Academy/blob/main/docs/dcs-accuracy.md).
@@ -22,7 +26,8 @@ Each lab has an **Accuracy notes** section, other pages a "Simplified here" note
 
 Every DCS fact lives in `src/data` with a source in
 [docs/research](https://github.com/HDElectronics/Fox3-Academy/tree/main/docs/research): module manuals,
-official documentation and reproducible in-game observations. Uncertain values are listed openly.
+official documentation and reproducible in-game observations. Uncertain values are listed openly, and some are
+waiting for in-game checks (see the issues labelled `dcs-accuracy`).
 
 ## Found something wrong?
 

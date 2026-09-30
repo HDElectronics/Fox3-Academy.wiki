@@ -1,5 +1,10 @@
 # Getting Started
 
+## Open it
+
+Go to **[fox3-academy.pages.dev](https://fox3-academy.pages.dev)** in a desktop or tablet browser. Nothing to
+install, no account. Progress stays in your browser.
+
 ## Run it locally
 
 You need git and a current [Node.js](https://nodejs.org) LTS release (CI uses Node 24).
@@ -17,8 +22,8 @@ To get a single offline file:
 npm run build        # dist/index.html, open it in any modern browser
 ```
 
-The build inlines everything except the web fonts, so you can keep it on a second monitor or a tablet next
-to your DCS rig.
+The build inlines everything, fonts included, so it works offline: keep it on a second monitor or a tablet
+next to your DCS rig.
 
 ## First flight
 

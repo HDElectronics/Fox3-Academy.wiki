@@ -4,6 +4,8 @@
 jamming, IFF and the datalink, close combat, the landing pattern and the carrier, and close air support with a
 JTAC, in 3D, in your browser, for the jet you fly.
 
+**[▶ Open Fox3 Academy](https://fox3-academy.pages.dev)**: free, nothing to install, desktop or tablet browser.
+
 ![F-15C ripple-firing AIM-120Cs at four Su-27s](images/tws.png)
 
 Fox3 Academy is a free, open-source training companion for DCS World pilots. Pick your jet in the top bar

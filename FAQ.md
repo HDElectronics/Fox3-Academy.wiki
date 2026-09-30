@@ -1,5 +1,8 @@
 # FAQ
 
+**Where do I open it?**
+At [fox3-academy.pages.dev](https://fox3-academy.pages.dev). It is free and needs no install or account.
+
 **Do I need DCS World installed?**
 No. Fox3 Academy runs in a browser on its own. It teaches what you will see in DCS.
 

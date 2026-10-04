@@ -30,9 +30,11 @@ next to your DCS rig.
 1. **Pick your jet** in the Jet menu, top right. The app repaints itself in that jet's cockpit colour:
    turquoise for Flankers, Fulcrums and the Su-25T, grey for Western jets.
 2. **Set units** with the button next to it (km and m, or nm and ft). Russian jets start metric.
-3. **Open Learn** and follow the lesson path for your jet. Fighters: Radar, TWS, Missiles, Defense, RWR, then
-   Pattern & landing and Merge & guns. Attack jets: their own tab (Shkval & Vikhr for the Su-25T, Targeting pod &
-   Mavericks for the A-10C II), then CAS & JTAC. **Progress** shows what you have done on every jet; it is saved in
+3. **Open Learn** and follow the lesson path for your jet. The bar under the menu lists only the pages your jet
+   can open, grouped as BVR, Close combat, Flying and the jet's own pages under its name. Fighters: Radar, TWS,
+   Missiles, Defense, RWR, then Merge & guns and Pattern & landing (plus HARM & SEAD on the F/A-18C). Attack jets:
+   their own tab (Shkval & Vikhr for the Su-25T, Targeting pod & Mavericks for the A-10C II), then CAS & JTAC, with a
+   Continue button on the Learn page. **Progress** shows what you have done on every jet; it is saved in
    your browser only.
 4. **Open Practice** for the free TWS lab and the Radar, Missile and Defense experiments.
 5. **Open Fly** for a full sortie, or **Reference** for your kneeboard.

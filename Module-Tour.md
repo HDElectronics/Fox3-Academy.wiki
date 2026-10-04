@@ -1,8 +1,9 @@
 # Module Tour
 
-Every module adapts to the jet selected in the top bar. BVR pages take the ten fighters; the air-to-ground
-pages take the attack jets (the Su-25T and the A-10C II). Pick a jet a page does not teach and it tells you which
-jets it does.
+Every module adapts to the jet selected in the top bar, and the Learn bar lists only the pages that jet can open,
+grouped as BVR, Close combat, Flying and the jet's own pages under its name. BVR pages take the ten fighters; the
+air-to-ground pages take the attack jets (the Su-25T and the A-10C II). Follow an old link to a page your jet does
+not fly and it tells you which jets it does.
 
 ## Learn
 
@@ -11,7 +12,13 @@ jets it does.
 What your jet can and cannot do in BVR: radar modes with the cockpit's own labels (ОБЗ, СНП, АТК on the
 Su-27), how many tracks and how many targets can have missiles at once, whether you can launch from TWS,
 detection range, RWR, chaff and flares, and one card per missile with its launch-zone ranges and the rule
-you must obey to guide it. **Progress** shows your completed lessons for every jet.
+you must obey to guide it. **Progress** shows your completed lessons for every jet. A fighter with pages of its own
+gets a row of them under the lesson path (HARM & SEAD on the F/A-18C).
+
+![Su-25T Learn page: its own pages and a Continue button](images/learn-attack.png)
+
+The attack jets have no BVR path: their Learn page lists their own pages with how many lessons you have done, and
+Continue opens the next one.
 
 ## Radar
 

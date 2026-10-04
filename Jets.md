@@ -19,7 +19,7 @@ radar modes and their cockpit labels, TWS rules, weapons, RWR, key bindings and 
 | M-2000C | Full fidelity | Razbam | Western, imperial |
 
 Fighters fly the BVR modules (Learn, Radar, TWS, Missiles, Defense, RWR, Sortie), Pattern & landing and Merge &
-guns. The F/A-18C also has its own HARM & SEAD tab.
+guns. The F/A-18C also has its own HARM & SEAD tab. The Learn bar shows each jet only the pages it can open.
 
 ## Attack jets
 

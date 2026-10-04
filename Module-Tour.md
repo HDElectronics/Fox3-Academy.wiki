@@ -91,6 +91,29 @@ circle, high yo-yo, guns tracking and defence, a close-range lock and IR shot, a
 rule-based fighting AI. Each jet shows its own gun sight (FC3 funnel and LCOS, Hornet funnel, Viper EEGS, Tomcat
 RTGS, ...).
 
+## HARM & SEAD (F/A-18C)
+
+![F/A-18C SP shot: HUD, EW page, HARM format and UFC](images/harm.png)
+
+Suppression of enemy air defences with the AGM-88C HARM in the Hornet. You work the real cockpit flow on clickable
+displays: the HUD, the left DDI EW page, the right DDI stores and HARM formats, the UFC, the HSI and the throttle,
+with every DCS key also on an on-screen button. Every press says why, with the ED guide page.
+
+- **Radars**: a 3D gallery of the SA-6, SA-8, SA-11, SA-15 and SA-10 batteries: which vehicle carries the radar, its
+  RWR symbol, its TOO class and its PB code.
+- **Homing**: four short films of how a HARM flies, and how it misses when the radar goes quiet.
+- **SP** (self-protect), **TOO** (target of opportunity: field of view, CLASS filter, HARM Sequence, Cage/Uncage
+  hand-off), **PB** (pre-briefed: UFC code, WPDSG, HUD pull-up cues) and **Pullback** (a lock readies a HARM against
+  that radar).
+- **Live**: a SEAD run against several sites that shoot back and switch off when a HARM comes.
+- **Missions**: two practice missions for DCS (safe ranges and a live SEAD) to download and fly.
+
+![Animated PB guide: the HARM's flight and the code it listens for](images/harm-pb.png)
+
+Each mode opens with an animated guide: SP (cue, HARM Sequence, a lock and the shot back, a radar going quiet), TOO,
+Cage/Uncage (what a hand-off is), and PB at an SA-11, SA-10 or SA-6 site, code by code. **Code appendix** opens the
+guide's full table of PB codes, RWR symbols and classes.
+
 ## Shkval & Vikhr (Su-25T)
 
 ![Su-25T Vikhr drill: IT-23M and the ИЛС](images/strike.png)

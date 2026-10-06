@@ -131,10 +131,14 @@ and track, recover a track, set up the laser, deliver a GBU-12 in AUTO, and trou
 Hold slew controls for smooth movement; tap for fine adjustments. Narrower FOV slows slewing. IR/TV,
 WHT/BLK and an optional green viewing filter help practise reading the scene.
 
-Set **FLIR UFC → LTDC** and **SMS → CODE** independently, pressing ENT to apply each preset.
+The 3D range sits above a cockpit strip containing the HUD, STORES DDI, FLIR DDI and UFC.
+Click **CODE** on STORES or **UFC** on FLIR, select the displayed UFC option, enter 1688 or 1687
+on the keypad, then ENT. Pod LTDC and bomb CODE remain independent.
 Arm LTD/R; box TRIG for manual trigger practice (Space). A tap emits for two seconds; a hold continues emission.
 For the AUTO delivery, leave TRIG unboxed, arm Master Arm, start the aligned training pass, and hold
 Weapon Release (RAlt+Space or the on-screen button) through REL zero. Watch LASER, then TTI.
+The upper view follows the original Blender GBU-12 exterior, with a visible trail and impact flash/smoke.
+Switch to Range camera to orbit. The bomb is enlarged four times; flight and effects are illustrative.
 
 Code mismatch, lost track and laser-off cases each save their result. All three finish troubleshooting.
 The pass is scripted: 8 seconds to release, 12 seconds to impact and a final-three-second illumination

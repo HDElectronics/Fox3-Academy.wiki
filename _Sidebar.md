@@ -14,3 +14,5 @@
 - [Issues](https://github.com/HDElectronics/Fox3-Academy/issues)
 - [Backlog](https://github.com/HDElectronics/Fox3-Academy/blob/main/BACKLOG.md)
 - [Roadmap](https://github.com/HDElectronics/Fox3-Academy/blob/main/ROADMAP.md)
+
+- [Project board](https://github.com/users/HDElectronics/projects/1)

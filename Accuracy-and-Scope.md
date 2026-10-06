@@ -34,3 +34,12 @@ waiting for in-game checks (see the issues labelled `dcs-accuracy`).
 That is the most valuable report you can make. Open a
 ["Differs from DCS" issue](https://github.com/HDElectronics/Fox3-Academy/issues/new/choose) with the jet,
 the page, what DCS does, and evidence (manual page, track file, Tacview capture, DCS version).
+
+## Hornet ATFLIR and GBU-12
+
+The pod uses original 3D scenery and artistic IR/green filters. Camera FOV, slew rates, acquisition and
+obstruction are teaching abstractions. The GBU-12 run omits flight handling and ballistics; its 8/12-second
+countdowns, automatic-laser window and final-three-second success rule are arbitrary lesson pacing.
+The ED March 2024 guide supports the cockpit procedure; current-game observations are tracked in
+[issue #88](https://github.com/HDElectronics/Fox3-Academy/issues/88). See the
+[research notes](https://github.com/HDElectronics/Fox3-Academy/blob/main/docs/research/fa18c-lgb.md).

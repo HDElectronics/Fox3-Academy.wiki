@@ -13,7 +13,7 @@ What your jet can and cannot do in BVR: radar modes with the cockpit's own label
 Su-27), how many tracks and how many targets can have missiles at once, whether you can launch from TWS,
 detection range, RWR, chaff and flares, and one card per missile with its launch-zone ranges and the rule
 you must obey to guide it. **Progress** shows your completed lessons for every jet. A fighter with pages of its own
-gets a row of them under the lesson path (HARM & SEAD on the F/A-18C).
+gets a row of them under the lesson path (HARM & SEAD and ATFLIR on the F/A-18C).
 
 ![Su-25T Learn page: its own pages and a Continue button](images/learn-attack.png)
 
@@ -112,7 +112,8 @@ with every DCS key also on an on-screen button. Every press says why, with the E
 - **SP** (self-protect), **TOO** (target of opportunity: field of view, CLASS filter, HARM Sequence, Cage/Uncage
   hand-off), **PB** (pre-briefed: UFC code, WPDSG, HUD pull-up cues) and **Pullback** (a lock readies a HARM against
   that radar).
-- **Live**: a SEAD run against several sites that shoot back and switch off when a HARM comes.
+- **Live**: each site makes one scripted shutdown, then can be engaged after its radar returns. This makes the lesson completable with four HARMs; the behavior is explicitly simplified.
+- **Troubleshooting**: five fault cases covering TOO hand-off, PB code, target point, radar silence and last-weapon target choice.
 - **Missions**: two practice missions for DCS (safe ranges and a live SEAD) to download and fly.
 
 ![Animated PB guide: the HARM's flight and the code it listens for](images/harm-pb.png)
@@ -120,6 +121,25 @@ with every DCS key also on an on-screen button. Every press says why, with the E
 Each mode opens with an animated guide: SP (cue, HARM Sequence, a lock and the shot back, a radar going quiet), TOO,
 Cage/Uncage (what a hand-off is), and PB at an SA-11, SA-10 or SA-6 site, code by code. **Code appendix** opens the
 guide's full table of PB codes, RWR symbols and classes.
+
+## ATFLIR and laser weapons (F/A-18C)
+
+[Open the laser lesson](https://fox3-academy.pages.dev/#/atflir?lesson=laser).
+
+Seven exercises use an original 3D depot and truck targets: assign FLIR control, find a target, designate
+and track, recover a track, set up the laser, deliver a GBU-12 in AUTO, and troubleshoot a delivery.
+Hold slew controls for smooth movement; tap for fine adjustments. Narrower FOV slows slewing. IR/TV,
+WHT/BLK and an optional green viewing filter help practise reading the scene.
+
+Set **FLIR UFC → LTDC** and **SMS → CODE** independently, pressing ENT to apply each preset.
+Arm LTD/R; box TRIG for manual trigger practice (Space). A tap emits for two seconds; a hold continues emission.
+For the AUTO delivery, leave TRIG unboxed, arm Master Arm, start the aligned training pass, and hold
+Weapon Release (RAlt+Space or the on-screen button) through REL zero. Watch LASER, then TTI.
+
+Code mismatch, lost track and laser-off cases each save their result. All three finish troubleshooting.
+The pass is scripted: 8 seconds to release, 12 seconds to impact and a final-three-second illumination
+check are arbitrary teaching rules, not DCS ballistics or laser performance. Codes 1688/1687 are exercise
+presets. Cockpit procedures follow ED's March 2024 manual; [current-game verification remains open](https://github.com/HDElectronics/Fox3-Academy/issues/88).
 
 ## Shkval & Vikhr (Su-25T)
 
